@@ -1,0 +1,153 @@
+/* Portfolio Leonard Vaupel - shared styles (follows the CV look) */
+:root {
+  --bg: #fff;
+  --ink: #1c1c1c;
+  --strong: #000;
+  --muted: #555;
+  --accent: #f5be1b;
+  --on-accent: #1c1c1c;
+  --line: #d9d9d9;
+  --soft: #faf7ee;
+  --max: 980px;
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: #141414;
+  --ink: #eaeaea;
+  --strong: #fff;
+  --muted: #a8a8a8;
+  --line: #3a3a3a;
+  --soft: #1f1d17;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Calibri, "Carlito", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+a { color: inherit; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+a:hover { color: var(--strong); background: rgba(245, 190, 27, .18); }
+
+img { max-width: 100%; display: block; }
+
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 2px; }
+
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+/* Header / nav */
+.site-header { border-bottom: 1px solid var(--line); }
+.site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; flex-wrap: wrap; }
+.brand { font-weight: 700; letter-spacing: 3px; text-transform: uppercase; text-decoration: none; font-size: 15px; }
+.brand:hover { background: none; }
+.brand::before { content: ""; display: inline-block; width: 9px; height: 9px; background: var(--accent); margin-right: 8px; vertical-align: 1px; }
+.nav { display: flex; gap: 22px; flex-wrap: wrap; margin-left: auto; }
+.nav a { text-decoration: none; font-size: 14px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; color: var(--muted); padding: 4px 0; border-bottom: 2px solid transparent; }
+.nav a:hover, .nav a[aria-current="page"] { color: var(--ink); background: none; border-bottom-color: var(--accent); }
+.tools { display: flex; align-items: center; gap: 14px; }
+.lang-switch { font-size: 14px; font-weight: 700; letter-spacing: 1.6px; color: var(--muted); }
+.lang-switch a { text-decoration: none; color: var(--muted); }
+.lang-switch a:hover { color: var(--ink); background: none; }
+.lang-switch .current { color: var(--ink); }
+.theme-toggle { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; padding: 0; border: 1px solid var(--line); border-radius: 50%; background: transparent; color: var(--ink); cursor: pointer; }
+.theme-toggle:hover { border-color: var(--ink); }
+.theme-toggle svg { width: 18px; height: 18px; }
+.theme-toggle .icon-sun, [data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+.no-js .theme-toggle { display: none; }
+
+main.wrap { padding-top: 56px; padding-bottom: 72px; }
+
+/* Headings like the CV */
+h1 { font-size: 44px; font-weight: 700; letter-spacing: 7px; text-transform: uppercase; line-height: 1.08; }
+h2 { font-size: 16px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; border-bottom: 1px solid var(--line); padding-bottom: 6px; margin: 56px 0 20px; }
+h2::before { content: ""; display: inline-block; width: 10px; height: 10px; background: var(--accent); margin-right: 10px; vertical-align: 1px; }
+h3 { font-size: 20px; line-height: 1.25; margin-bottom: 6px; }
+p + p { margin-top: 12px; }
+
+.role { margin-top: 12px; font-size: 15px; font-weight: 700; letter-spacing: 2.4px; text-transform: uppercase; color: var(--muted); }
+.bar { width: 56px; height: 4px; background: var(--accent); margin: 18px 0; }
+.meta { font-size: 14px; color: var(--muted); letter-spacing: 1px; text-transform: uppercase; }
+.muted { color: var(--muted); }
+.lead { font-size: 19px; max-width: 46em; }
+
+/* Hero */
+.hero { display: grid; grid-template-columns: 1fr 200px; gap: 48px; align-items: start; }
+.hero .photo { width: 200px; height: 250px; object-fit: cover; border-radius: 14px; }
+.contact { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 4px; font-size: 16px; }
+.contact noscript { color: var(--muted); }
+.no-js .js-mail { display: none; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+
+.btn { display: inline-block; padding: 11px 20px; font-size: 14px; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; text-decoration: none; border: 2px solid var(--ink); border-radius: 6px; background: var(--accent); color: var(--on-accent); }
+.btn:hover { background: var(--ink); color: var(--bg); }
+.btn.ghost { background: transparent; color: var(--ink); }
+.btn.ghost:hover { background: var(--ink); color: var(--bg); }
+
+/* Project cards */
+.cards { display: grid; gap: 20px; grid-template-columns: 1fr; }
+.card { position: relative; border: 1px solid var(--line); border-radius: 10px; padding: 24px 24px 22px; display: flex; flex-direction: column; gap: 8px; transition: border-color .15s, transform .15s; }
+.card:hover, .card:focus-within { border-color: var(--ink); transform: translateY(-2px); }
+.card.main { grid-column: 1 / -1; background: var(--soft); border-left: 5px solid var(--accent); }
+.card p { color: var(--ink); }
+.card .more { margin-top: auto; padding-top: 8px; font-size: 14px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; }
+.card a.stretch { text-decoration: none; }
+.card a.stretch::after { content: ""; position: absolute; inset: 0; }
+.card a.stretch:hover { background: none; }
+.tag { display: inline-block; font-size: 13px; letter-spacing: .8px; text-transform: uppercase; color: var(--muted); }
+
+/* Skills */
+.skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px 32px; }
+.sk b { display: block; font-size: 13px; letter-spacing: 1.4px; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; }
+
+/* Lists with yellow bullets */
+ul.dots { list-style: none; }
+ul.dots li { position: relative; padding-left: 18px; margin-bottom: 8px; }
+ul.dots li::before { content: "\2022"; position: absolute; left: 2px; color: var(--accent); font-weight: 700; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; }
+.chips li { font-size: 14px; border: 1px solid var(--line); border-radius: 999px; padding: 3px 12px; }
+
+.note { margin-top: 20px; padding: 14px 18px; background: var(--soft); border-left: 4px solid var(--accent); font-size: 16px; }
+
+figure { margin: 8px 0 0; }
+figure svg { width: 100%; height: auto; display: block; }
+figcaption { font-size: 14px; color: var(--muted); margin-top: 8px; }
+
+.shots { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.shots img { border: 1px solid var(--line); border-radius: 8px; }
+.placeholder { aspect-ratio: 16 / 10; border: 2px dashed var(--line); border-radius: 10px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 20px; color: var(--muted); background: var(--soft); }
+
+.back { display: inline-block; margin-bottom: 28px; font-size: 14px; letter-spacing: 1.4px; text-transform: uppercase; text-decoration: none; color: var(--muted); }
+.back:hover { color: var(--ink); background: none; }
+
+/* Game embed */
+.game { width: 100%; max-width: 960px; aspect-ratio: 16 / 10; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: #231f20; }
+.game iframe { width: 100%; height: 100%; border: 0; display: block; }
+.mobile-hint { display: none; }
+
+/* Footer */
+.site-footer { border-top: 1px solid var(--line); padding: 26px 0 40px; font-size: 14px; color: var(--muted); }
+.site-footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 22px; justify-content: space-between; }
+
+@media (max-width: 760px) {
+  body { font-size: 16px; }
+  main.wrap { padding-top: 36px; padding-bottom: 56px; }
+  h1 { font-size: 32px; letter-spacing: 4px; }
+  h2 { margin-top: 44px; }
+  .hero { grid-template-columns: 1fr; gap: 24px; }
+  .hero .photo { order: -1; width: 140px; height: 175px; }
+  .cards, .skills, .shots { grid-template-columns: 1fr; }
+  .nav { gap: 16px; order: 3; flex-basis: 100%; margin-left: 0; }
+  .tools { margin-left: auto; }
+  .site-header .wrap { padding-top: 12px; padding-bottom: 12px; }
+  .mobile-hint { display: block; }
+}

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="de" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>try{var t=localStorage.getItem('theme')}catch(e){}document.documentElement.setAttribute('data-theme',t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'))</script>
+<link rel="alternate" hreflang="de" href="https://leonard1967.github.io/projekte/bachelorarbeit.html">
+<link rel="alternate" hreflang="en" href="https://leonard1967.github.io/en/projekte/bachelorarbeit.html">
+<title>Bachelorarbeit: Serious Game zu Social Inhibition of Return · Leonard Vaupel</title>
+<meta name="description" content="Unity-WebGL-Serious-Game für ein psychologisches Online-3D-Experiment zur Social Inhibition of Return in der Mensch-Roboter-Interaktion.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bachelorarbeit: Serious Game zu Social Inhibition of Return · Leonard Vaupel">
+<meta property="og:description" content="Unity-WebGL-Serious-Game für ein psychologisches Online-3D-Experiment zur Social Inhibition of Return in der Mensch-Roboter-Interaktion.">
+<meta property="og:url" content="https://leonard1967.github.io/projekte/bachelorarbeit.html">
+<meta property="og:image" content="https://leonard1967.github.io/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/main.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Leonard Vaupel</a>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="../index.html">Start</a>
+      <a href="../index.html#projekte" aria-current="page">Projekte</a>
+      <a href="../spielen.html">Spielen</a>
+    </nav>
+    <div class="tools">
+      <p class="lang-switch"><span class="current">DE</span> <span aria-hidden="true">|</span> <a href="../en/projekte/bachelorarbeit.html" hreflang="en" lang="en">EN</a></p>
+      <button class="theme-toggle" type="button" aria-label="Farbschema wechseln"><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.5M12 20v2.5M1.5 12H4M20 12h2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></g></svg></button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <a class="back" href="../index.html#projekte">← Alle Projekte</a>
+  <p class="meta">Bachelorarbeit · TU Berlin · April 2026</p>
+  <h1 style="font-size:clamp(28px,5vw,40px);letter-spacing:4px">Serious Game zu Social Inhibition of Return</h1>
+  <div class="bar"></div>
+  <p class="lead">Unity-WebGL-Anwendung für ein psychologisches Online-3D-Experiment zur Social Inhibition of Return (SIOR) in der Mensch-Roboter-Interaktion.</p>
+  <div class="actions">
+    <a class="btn" href="../spielen.html">Im Browser spielen</a>
+  </div>
+
+  <h2>Worum es geht</h2>
+  <p>Social Inhibition of Return beschreibt, dass Menschen langsamer auf einen Ort reagieren, an dem gerade ein Gegenüber gehandelt hat. Die Bachelorarbeit überträgt diese Fragestellung auf die Zusammenarbeit mit einem Roboter: Teilnehmende sitzen in einer 3D-Szene einem Co-Akteur (einem Nao-Roboter) gegenüber und drücken abwechselnd Knöpfe auf einem gemeinsamen Tisch, sobald diese grün aufleuchten.</p>
+  <p>Das Experiment läuft vollständig im Browser, sodass Studien online durchgeführt werden können. Dazu gehören ein Benutzername statt des Klarnamens, ein Audiotest und die Protokollierung der Sitzungsdaten.</p>
+
+  <h2>Umsetzung</h2>
+  <ul class="dots">
+    <li>3D-Szene, Ablaufsteuerung und Interaktion in <b>Unity</b> mit <b>C#</b></li>
+    <li>Export als <b>WebGL</b>-Build, der ohne Installation im Browser läuft</li>
+    <li>Konfigurierbarer Versuchsablauf (z. B. Ton an/aus, Signaldauer, Art des Co-Akteurs)</li>
+  </ul>
+
+  <h2>Eindrücke</h2>
+  <div class="shots">
+    <figure>
+      <img src="../assets/spiel-szene.jpg" alt="3D-Szene: Tisch mit vier roten Knöpfen, gegenüber ein Nao-Roboter" width="800" height="500" loading="lazy">
+      <figcaption>Die Versuchsszene: gemeinsamer Tisch mit dem Roboter als Gegenüber.</figcaption>
+    </figure>
+    <figure>
+      <img src="../assets/spiel-anleitung.jpg" alt="Anleitungsbildschirm des Experiments mit Vorschau der Szene" width="800" height="500" loading="lazy">
+      <figcaption>Anleitung vor dem Start (Steuerung über die Tasten W und P).</figcaption>
+    </figure>
+  </div>
+
+  <h2>Technik</h2>
+  <ul class="chips">
+    <li>Unity</li>
+    <li>C#</li>
+    <li>WebGL</li>
+    <li>3D</li>
+    <li>Experimentdesign</li>
+  </ul>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 Leonard Vaupel</span>
+    <span><a href="https://github.com/Leonard1967">github.com/Leonard1967</a> · <a class="js-mail" href="#">E-Mail</a><noscript>E-Mail auf Anfrage über GitHub</noscript> · <a href="../datenschutz.html">Datenschutz</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
