@@ -123,7 +123,7 @@ figure svg { width: 100%; height: auto; display: block; }
 figcaption { font-size: 14px; color: var(--muted); margin-top: 8px; }
 
 .shots { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
-.shots img { border: 1px solid var(--line); border-radius: 8px; }
+.shots img { height: auto; border: 1px solid var(--line); border-radius: 8px; }
 .placeholder { aspect-ratio: 16 / 10; border: 2px dashed var(--line); border-radius: 10px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 20px; color: var(--muted); background: var(--soft); }
 
 .back { display: inline-block; margin-bottom: 28px; font-size: 14px; letter-spacing: 1.4px; text-transform: uppercase; text-decoration: none; color: var(--muted); }
