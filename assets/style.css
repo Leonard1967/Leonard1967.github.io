@@ -91,6 +91,7 @@ p + p { margin-top: 12px; }
 .btn:hover { background: var(--ink); color: var(--bg); }
 .btn.ghost { background: transparent; color: var(--ink); }
 .btn.ghost:hover { background: var(--ink); color: var(--bg); }
+.btn.is-revealed { letter-spacing: 0; text-transform: none; overflow-wrap: anywhere; }
 
 /* Project cards */
 .cards { display: grid; gap: 20px; grid-template-columns: 1fr; }
